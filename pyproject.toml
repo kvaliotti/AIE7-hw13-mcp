@@ -5,10 +5,18 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "async>=0.6.2",
+    "dotenv>=0.9.9",
+    "fastmcp>=2.11.2",
+    "langchain-mcp-adapters>=0.1.9",
+    "langchain[openai]>=0.3.27",
     "langgraph>=0.3.27",
+    "langgraph-prebuilt>=0.1.8",
+    "mcp-client>=0.0.0",
     "mcp[cli]>=1.6.0",
     "numpy>=2.2.4",
     "openai>=1.72.0",
     "python-dotenv>=1.1.0",
+    "requests>=2.31.0",
     "tavily-python>=0.5.4",
 ]
