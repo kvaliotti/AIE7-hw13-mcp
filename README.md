@@ -86,8 +86,16 @@ There are a few activities for this assignment!
 
 Choose an API that you enjoy using - and build an MCP server for it!
 
+##### ✅ Answer:
+
+Please check findicon.py & server.py.
+
 ### 🏗️ Activity #2: 
 
 Build a simple LangGraph application that interacts with your MCP Server.
 
 You can find details [here](https://github.com/langchain-ai/langchain-mcp-adapters)!
+
+##### ✅ Answer:
+
+Please check langchainagentmcp.py
